@@ -60,3 +60,4 @@ export class GetProductInput {
     @Field()
     productId: string;
 }
+
