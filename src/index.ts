@@ -5,10 +5,7 @@ import express from "express";
 import { buildSchema } from "type-graphql";
 import cookieParser from "cookie-parser";
 import { ApolloServer } from "apollo-server-express";
-import {
-  ApolloServerPluginLandingPageGraphQLPlayground,
-  ApolloServerPluginLandingPageProductionDefault,
-} from "apollo-server-core";
+import { ApolloServerPluginLandingPageGraphQLPlayground, ApolloServerPluginLandingPageProductionDefault,} from "apollo-server-core";
 import { resolvers } from "./resolvers";
 import { connectToMongo } from "./utils/mongo";
 import { verifyJwt } from "./utils/jwt";
